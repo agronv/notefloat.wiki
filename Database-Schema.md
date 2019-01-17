@@ -69,5 +69,5 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `follower_id` references `users`  
-+ `followee_id` references `users` or `tracks` 
++ `followee_id` references `users`
 + index on `follower_id`, `followee_id`
