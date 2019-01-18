@@ -7,45 +7,51 @@
       1: {
         id: 1,
         username: "slime_jimmy",
-        image_url: "image1.jpg"
+        image_url: "slime_jimmy.jpg",
+        description: "good vibes only",
+        email: "slime_jimmy@gmail.com",
       },
       2: {
         id: 2,
-        body: "agron",
-        image_url: "image2.jpg"
+        username: "agron",
+        image_url: "agron.jpg",
+        description: "bad vibes only",
+        email: "agron@gmail.com",
       },
       3: {
         id: 3,
-        username: "user3",
-        image_url: "image3.jpg"
+        username: "alton brown",
+        image_url: "alton_brown.jpg",
+        description: "good eats only",
+        email: "alton_brown@gmail.com",
       }
     },
     tracks: {
       11: {
         id: 11,
         user_id: 1,
-        title: "song1",
-        image_url: "songImage1.jpg",  
+        title: "alright",
+        image_url: "alright.jpg",  
       },
       25: {
         id: 25,
         user_id: 2,
-        title: "song2",
-        image_url: "songImage1.jpg",  
+        title: "home alone with you",
+        image_url: "home_alone.jpg",  
       }
     }
     comments: {
       11: {
         id: 11,
         user_id: 1,
-        body: "body1",
+        body: "wow fire",
         track_id: 11,  
         parent_comment_id: null,
       },
       25: {
         id: 25,
         user_id: 2,
-        body: "body2",
+        body: "simply amazing",
         track_id: 11,  
         parent_comment_id: 11,
       }
@@ -54,14 +60,14 @@
       1: {
         id: 1,
         user_id: 2,
-        title: "song2",
-        image_url: "songImage1.jpg", 
+        title: "home alone with you",
+        image_url: "home_alone.jpg", 
         length: 200,
       },
     },
   },
   ui: {
-    loading: true/false
+    loading: true,
   },
   errors: {
     login: ["Incorrect username/password combination"],
