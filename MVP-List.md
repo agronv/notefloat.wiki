@@ -22,12 +22,12 @@ NoteFloat, a SoundCloud clone, is a music app that allows users to post there ow
   + Users can comment on a track when logged in
   + Users can comment on other comments when logged in
 
-### 6. User pages (01/39/2019, 1 day)
+### 6. User pages (01/29/2019, 1 day)
   + Users will be redirected to users profile page on log in
   + Users can view created songs and albums
   + Users can view followers and followees 
 
-### 7. Likes (01/39/2019, 1 day)
+### 7. Likes (01/30/2019, 1 day)
   + Users can like tracks
   + liked tracks will show up on users page
   + like count will increase
