@@ -18,12 +18,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `UserIndex`
     + `UserIndexItem`
 + `/users/:userId`
-  + `UserDetail`
+  + `UserShow`
 + `/users/:userId/songs` 
   + `UsersSong`
     + `UsersSongItem`
 + `/songs/:id`
-  `SongDetail`
+  `SongShow`
 + `/songs`
   + `SongIndex`
     + `SongIndexItem`
