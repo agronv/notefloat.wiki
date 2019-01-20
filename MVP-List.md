@@ -9,12 +9,12 @@ NoteFloat, a SoundCloud clone, is a music app that allows users to post there ow
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in (creating tracks, albums, and commenting)
 
-### 3. Song CRUD (01/24/2019, 1 days)
+### 3. Song CRUD (01/25/2019, 2 days)
   + Logged in users can create tracks
   + Users can listen to songs 
   + Logged in users can edit/delete existing songs only if they own the song
 
-### 4. Playing songs with progress bar with continuous play (01/27/2018, 2 days)
+### 4. Playing songs with progress bar with continuous play (01/27/2018, 1 days)
   + when a user is playing a song, it won;t be interrupted by anything including logging in
   + progress bar pops up at the bottom which allows users to go to the tracks page
 
